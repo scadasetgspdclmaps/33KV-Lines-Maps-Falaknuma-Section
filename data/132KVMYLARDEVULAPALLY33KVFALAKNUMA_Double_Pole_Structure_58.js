@@ -1,0 +1,1 @@
+var json_132KVMYLARDEVULAPALLY33KVFALAKNUMA_Double_Pole_Structure_58 = {"type":"FeatureCollection","name":"132KVMYLARDEVULAPALLY33KVFALAKNUMA_Double_Pole_Structure_58","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"fid":"1","Label":"DP"},"geometry":{"type":"Point","coordinates":[78.445703,17.315217]}}]}
